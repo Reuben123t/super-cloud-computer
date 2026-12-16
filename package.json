@@ -1,6 +1,6 @@
 {
   "name": "super-cloud-computer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cross-platform cloud workspace",
   "main": "electron/main.cjs",
   "author": "Super Cloud Computer",
@@ -18,11 +18,32 @@
   "build": {
     "appId": "computer.supercloud.desktop",
     "productName": "Super Cloud Computer",
-    "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "build/icon.png", "package.json"],
-    "win": { "target": "nsis", "icon": "build/icon.ico" },
-    "mac": { "target": "dmg", "icon": "build/icon.png" },
-    "linux": { "target": ["AppImage", "deb"], "category": "Development", "icon": "build/icon.png" }
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.png"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Development",
+      "icon": "build/icon.png",
+      "maintainer": "Reuben123t <Reuben123t@users.noreply.github.com>"
+    }
   },
   "dependencies": {
     "@fontsource/dm-sans": "5.3.1",
